@@ -1,0 +1,34 @@
+
+    {
+   "Logincredential": { "username": "Peelu", "password": "Peelu123" },
+
+    "invalidUsername":{
+        "username": "000",
+        "password":"Peelu123"
+     },
+
+     "invalidPassword":{
+        "username": "Peelu",
+        "password":" oo"
+     },
+     "invalidnamePword":{
+        "username": "000",
+        "password":"kk"
+     },
+      "signupvalid":{
+        "username": "Amir",
+        "password":"Amir123"
+     },
+     
+        "enterorderdetails":{
+          "name" : "Aswini",
+            "country":"australia",
+            "city":"sydney",
+            "creditcard":"1233434344",
+            "month":"07/24", 
+           "year": "2028"
+        }
+     
+    
+     
+    }
