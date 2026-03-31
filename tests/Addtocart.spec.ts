@@ -47,7 +47,7 @@ await page.pause();
 
 
  // 9.  Login with valid credentials -> Select a product under Monitors-> Add to Cart 
-test.only('Verifylogin,add product-monitors,add to cart,click on pop up add detail and purchase', async({page})=>
+test('Verifylogin,add product-monitors,add to cart,click on pop up add detail and purchase', async({page})=>
 {
 await page.goto('https://www.demoblaze.com/');
 const objmng=new Objectmanger(page);
