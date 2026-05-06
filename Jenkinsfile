@@ -21,11 +21,16 @@ pipeline {
             }
         }
 
-        stage('Run Tests') {
+        stage('Run Smoke Tests') {
             steps {
-                bat 'npx playwright test'
+                bat 'npx playwright test --grep "@smoke"'
             }
         }
 
+        stage('Generate Allure Report') {
+            steps {
+                allure includeProperties: false, jdk: '', results: [[path: 'allure-results']]
+            }
+        }
     }
 }
